@@ -1,0 +1,5 @@
+subject,topic,question,difficulty,type,answer
+Computer Science,Operating System,What is an operating system?,Easy,Short,It manages computer hardware and software.
+Computer Science,Operating System,What is a process?,Easy,Short,A program in execution.
+Computer Science,Memory Management,Explain virtual memory.,Medium,Long,It provides additional memory using storage.
+Computer Science,CPU Scheduling,What is FCFS scheduling?,Easy,Short,First Come First Served scheduling.
