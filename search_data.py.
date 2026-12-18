@@ -1,0 +1,14 @@
+import pandas as pd
+
+# Load question dataset
+data = pd.read_csv("questions.csv")
+
+# Search by topic
+topic = input("Enter topic to search: ")
+
+results = data[
+    data["topic"].str.contains(topic, case=False, na=False)
+]
+
+print("Search Results:")
+print(results)
